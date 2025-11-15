@@ -1,0 +1,160 @@
+/* General styles */
+body {
+  font-family: "Helvetica Neue", sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: #333;
+}
+
+p {
+  color: #555;
+}
+
+/* Header styles */
+header {
+  font-size: 28px;
+  font-family: "Arial", sans-serif;
+  background-color: #008bff;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+/* Navigation styles */
+nav ul li a {
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #555;
+}
+
+/* Form styles */
+form {
+  flex-basis: 48%;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Map styles */
+.map div {
+  min-zoom: -3;
+}
+
+#map {
+  height: 100%;
+}
+/* Text of the map container*/
+#mapContainer {
+  text-align: center;
+  flex-direction: column;
+}
+
+/* Media queries (different devices aka. desktop and mobile) */
+@media (min-width: 1250px) {
+  #formContainer {
+    display: flex;
+    flex-direction: row;
+  }
+
+  #formContainer > *:not(:last-child) {
+    margin-right: 10px;
+  }
+
+  #contentContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  #chartContainer {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+  }
+
+  #pieChart,
+  #lineChart {
+    flex: 1;
+    margin-bottom: 10px;
+    width: 100%;
+  }
+
+  #mapContainer {
+    width: 40%;
+    height: 60vh;
+    float: right;
+    flex-direction: column;
+  }
+}
+
+/* CSS for mobile devices like phones but also tablets */
+@media (max-width: 1250px) {
+  #chartContainer {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  /* map container height for mobile view */
+  #mapContainer {
+    height: 500px;
+    width: 100%;
+  }
+
+  #pieChart,
+  #lineChart {
+    margin-bottom: 20px;
+  }
+}
+
+#pieChart,
+#lineChart {
+  flex: 1;
+  /*this will later be changed to flex in the js code*/
+  display: none;
+}
+
+#pieChart {
+  height: 300px;
+}
+
+#lineChart {
+  height: 400px;
+}
